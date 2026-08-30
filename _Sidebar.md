@@ -1,0 +1,52 @@
+### [🏠 Home](Home)
+
+**Section 0 — Getting Started**
+- [Git Repository Setup](Set-Up-Your-Git-Repository)
+- [Scaffold a React App](Scaffold-Your-First-React-App)
+- [Browser & React DevTools](Browser-And-React-DevTools)
+- [Repo Structure](Repo-Structure)
+
+**Section JS — JavaScript Foundations**
+- [How to Run the Code](JS-Foundations-Overview)
+- [Functions, Scope & Closures](JS-Functions-Scope-Closures)
+- [Arrays, Objects & Destructuring](JS-Arrays-Objects-Destructuring)
+- [Async & Promises](JS-Async)
+- [The Event Loop](JS-Event-Loop)
+- [DOM & Event Listeners](JS-DOM-Event-Listeners)
+- [Modules & `this`](JS-Modules-This)
+
+**Section 1 — React Fundamentals**
+- [JSX](JSX-Describing-UI)
+- [Components](Components)
+- [Props](Props)
+- [State & useState](State-And-useState)
+- [Handling Events](Handling-Events)
+- [Conditional Rendering](Conditional-Rendering)
+- [Lists & Keys](Lists-And-Keys)
+
+**Section 2 — Hooks & Effects**
+- [useEffect](useEffect)
+- [useRef](useRef)
+- [useContext](useContext)
+- [useReducer](useReducer)
+- [useMemo & useCallback](useMemo-And-useCallback)
+- [Custom Hooks](Custom-Hooks)
+
+**Section 3 — Intermediate**
+- [Forms & Controlled Inputs](Forms-And-Controlled-Inputs)
+- [Component Composition](Component-Composition)
+- [Lifting State Up](Lifting-State-Up)
+- [Error Boundaries](Error-Boundaries)
+- [Performance](Performance)
+
+**Section 4 — External Libraries**
+- [Routing](Routing)
+- [Data Fetching](Data-Fetching)
+- [State Management](State-Management)
+- [Styling](Styling)
+- [Form Libraries](Form-Libraries)
+- [UI Kits](UI-Kits)
+- [Testing](Testing)
+
+**Section 5 — Capstone**
+- [Full Application](Capstone-Full-Application)
