@@ -1,6 +1,6 @@
 # Handling Events
 
-> **Section 1 · Chapter 5**
+> **Section 1 · Chapter 6**
 
 React attaches event handlers with camelCase props like `onClick`, `onChange`, `onSubmit`. You pass a **function** (not a call) as the handler.
 

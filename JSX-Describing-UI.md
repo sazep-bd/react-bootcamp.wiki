@@ -82,4 +82,4 @@ export default App
 
 ---
 
-Next: [Components](Components) →
+Next: [The DOM & the Virtual DOM](DOM-And-Virtual-DOM) →

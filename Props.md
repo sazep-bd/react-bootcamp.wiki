@@ -1,6 +1,6 @@
 # Props: Passing Data Down
 
-> **Section 1 · Chapter 3**
+> **Section 1 · Chapter 4**
 
 **Props** (properties) are how a parent component passes data to a child. They flow **one way**: down. A child receives props as a single object argument and treats them as **read-only**.
 

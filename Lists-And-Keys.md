@@ -1,6 +1,6 @@
 # Rendering Lists & Keys
 
-> **Section 1 · Chapter 7**
+> **Section 1 · Chapter 8**
 
 To render a collection, you `map` an array to an array of JSX elements. React needs a **`key`** on each item so it can track which is which across renders.
 

@@ -1,6 +1,6 @@
 # Components
 
-> **Section 1 · Chapter 2**
+> **Section 1 · Chapter 3**
 
 A **component** is a JavaScript function that returns JSX. Components are the building blocks of every React app — you compose small ones into bigger ones.
 

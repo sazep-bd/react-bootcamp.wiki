@@ -130,4 +130,4 @@ npm test -- --run     # single run (no watch mode)
 
 ---
 
-You've surveyed the ecosystem. Time to build something real: [Build a Full Application](Capstone-Full-Application) →
+You've surveyed the ecosystem. One more concept before you build: [SSR vs CSR vs SSG: Rendering Strategies](SSR-CSR-SSG) →

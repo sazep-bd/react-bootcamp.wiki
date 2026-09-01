@@ -17,6 +17,7 @@
 
 **Section 1 — React Fundamentals**
 - [JSX](JSX-Describing-UI)
+- [DOM & Virtual DOM](DOM-And-Virtual-DOM)
 - [Components](Components)
 - [Props](Props)
 - [State & useState](State-And-useState)
@@ -47,6 +48,7 @@
 - [Form Libraries](Form-Libraries)
 - [UI Kits](UI-Kits)
 - [Testing](Testing)
+- [SSR vs CSR vs SSG](SSR-CSR-SSG)
 
 **Section 5 — Capstone**
 - [Full Application](Capstone-Full-Application)

@@ -36,6 +36,7 @@ The material is split into **sections**. Each section contains **chapters**. Eac
 
 ### Section 1 — React Fundamentals
 - [JSX: Describing UI](JSX-Describing-UI)
+- [The DOM & the Virtual DOM](DOM-And-Virtual-DOM)
 - [Components](Components)
 - [Props: Passing Data Down](Props)
 - [State & the useState Hook](State-And-useState)
@@ -66,6 +67,7 @@ The material is split into **sections**. Each section contains **chapters**. Eac
 - [Forms at Scale: React Hook Form vs Formik](Form-Libraries)
 - [UI Component Kits: MUI vs Chakra vs shadcn/ui](UI-Kits)
 - [Testing: Vitest & React Testing Library vs Jest](Testing)
+- [SSR vs CSR vs SSG: Rendering Strategies](SSR-CSR-SSG)
 
 ### Section 5 — Capstone
 - [Build a Full Application](Capstone-Full-Application)

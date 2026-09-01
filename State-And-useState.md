@@ -1,6 +1,6 @@
 # State & the useState Hook
 
-> **Section 1 · Chapter 4**
+> **Section 1 · Chapter 5**
 
 **State** is data that changes over time and, when it changes, causes the component to **re-render**. Props come from the parent; state is owned and updated by the component itself. You create state with the **`useState`** hook.
 

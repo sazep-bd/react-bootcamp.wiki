@@ -1,6 +1,6 @@
 # Conditional Rendering
 
-> **Section 1 · Chapter 6**
+> **Section 1 · Chapter 7**
 
 Often you want to show something only when a condition is true — a spinner while loading, an error message on failure, a logged-in menu. React uses plain JavaScript for this.
 
