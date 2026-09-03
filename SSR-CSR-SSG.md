@@ -295,4 +295,4 @@ Does the content change per request (logged-in user, cart)?
 
 ---
 
-[← Testing](Testing) · [Capstone →](Capstone-Full-Application)
+[← Testing](Testing) · Next: [React in Context: Other UI Libraries](React-In-Context-Other-UI-Libraries) →

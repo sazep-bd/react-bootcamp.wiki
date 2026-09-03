@@ -60,6 +60,13 @@ The material is split into **sections**. Each section contains **chapters**. Eac
 - [Performance & React.memo](Performance)
 - [Multi-Step Modal (Wizard)](Multi-Step-Modal)
 
+### Section 3.5 — Building Common Components
+- [Portals: Rendering Outside the Tree](Component-Portals)
+- [Tabs](Component-Tabs)
+- [Accordion](Component-Accordion)
+- [Dropdown & Click-Outside](Component-Dropdown)
+- [Toast Notifications](Component-Toast)
+
 ### Section 4 — External Libraries
 - [Routing: React Router vs TanStack Router](Routing)
 - [Server State: TanStack Query vs SWR vs RTK Query](Data-Fetching)
@@ -69,6 +76,7 @@ The material is split into **sections**. Each section contains **chapters**. Eac
 - [UI Component Kits: MUI vs Chakra vs shadcn/ui](UI-Kits)
 - [Testing: Vitest & React Testing Library vs Jest](Testing)
 - [SSR vs CSR vs SSG: Rendering Strategies](SSR-CSR-SSG)
+- [React in Context: Other UI Libraries](React-In-Context-Other-UI-Libraries)
 
 ### Section 5 — Capstone
 - [Build a Full Application](Capstone-Full-Application)

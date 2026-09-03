@@ -247,4 +247,4 @@ A tempting-but-worse approach is separate booleans: `showStep1`, `showStep2`, `i
 
 ---
 
-You finished the intermediate section! Next: [Routing: React Router vs TanStack Router](Routing) →
+You finished the intermediate section! Next, build the everyday components from scratch: [Portals: Rendering Outside the Tree](Component-Portals) →

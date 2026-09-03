@@ -41,6 +41,13 @@
 - [Performance](Performance)
 - [Multi-Step Modal (Wizard)](Multi-Step-Modal)
 
+**Section 3.5 — Building Common Components**
+- [Portals](Component-Portals)
+- [Tabs](Component-Tabs)
+- [Accordion](Component-Accordion)
+- [Dropdown & Click-Outside](Component-Dropdown)
+- [Toast Notifications](Component-Toast)
+
 **Section 4 — External Libraries**
 - [Routing](Routing)
 - [Data Fetching](Data-Fetching)
@@ -50,6 +57,7 @@
 - [UI Kits](UI-Kits)
 - [Testing](Testing)
 - [SSR vs CSR vs SSG](SSR-CSR-SSG)
+- [React in Context (Other UI Libraries)](React-In-Context-Other-UI-Libraries)
 
 **Section 5 — Capstone**
 - [Full Application](Capstone-Full-Application)
