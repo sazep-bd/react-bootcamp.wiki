@@ -39,6 +39,7 @@
 - [Lifting State Up](Lifting-State-Up)
 - [Error Boundaries](Error-Boundaries)
 - [Performance](Performance)
+- [Multi-Step Modal (Wizard)](Multi-Step-Modal)
 
 **Section 4 — External Libraries**
 - [Routing](Routing)

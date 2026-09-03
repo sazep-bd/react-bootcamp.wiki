@@ -89,4 +89,4 @@ export default function App() {
 
 ---
 
-You finished the intermediate section! Next: [Routing: React Router vs TanStack Router](Routing) →
+Next: [Multi-Step Modal (Wizard)](Multi-Step-Modal) →

@@ -58,6 +58,7 @@ The material is split into **sections**. Each section contains **chapters**. Eac
 - [Lifting State Up](Lifting-State-Up)
 - [Error Boundaries](Error-Boundaries)
 - [Performance & React.memo](Performance)
+- [Multi-Step Modal (Wizard)](Multi-Step-Modal)
 
 ### Section 4 — External Libraries
 - [Routing: React Router vs TanStack Router](Routing)
